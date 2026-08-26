@@ -1,0 +1,12 @@
+h1, p {
+    font-family: Arial, Helvetica, sans-serif;
+    color: seagreen;
+}
+
+body {
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
